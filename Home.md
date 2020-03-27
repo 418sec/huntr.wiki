@@ -27,14 +27,21 @@ How do I make sure that I haven't made a breaking change to a repository?
 ### Resources
 
 Pull Request Template
+
 Useful Links
+
 Request For Comment
+
 Literature on open source security
+
 Literature on bug bounty / crowd-sourcing
 
 ### Contributing to 418sec/huntr
 
 Making a literature change
+
 Becoming a sheriff
+
 Becoming a huntr
+
 Becoming a contributor/author
