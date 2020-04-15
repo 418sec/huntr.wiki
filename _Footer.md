@@ -1,8 +1,8 @@
+[huntr.dev website](https://www.huntr.dev/)
+
 <h1 align="left">
   <a href="https://www.huntr.dev/">
     <img src="static/icon.png" alt="huntr.dev" width="200px">
   </a>
   <br>
 </h1>
-
-[huntr.dev website](https://www.huntr.dev/)
