@@ -1,4 +1,4 @@
-For contributions to meet a high-quality standard within the pull requests, follow these good practices:
+For Pull Requests to meet a high-quality standard, follow these best practices:
 
 - Describe files changed in a high-level abstract, that should be understandable by a large audience without the necessity to read the code.
   - How did you fix the security issue?
