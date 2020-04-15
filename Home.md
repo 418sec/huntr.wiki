@@ -1,20 +1,15 @@
-<h1 align="left">
-  <img src="static/icon.png" alt="huntr.dev" width="200px"></a>
-  <br>
-</h1>
-
 ## Welcome to the huntr wiki!
 
 ### huntr - the bug bounty board for securing open source code
 
 We are currently in the process of writing our wiki page. This will include helpful resources and information relating to [huntr](https://huntr.dev) and how to use it.
 
-## Read me before contributing to [huntr.dev](https://huntr.dev)
+## Read before contributing to [huntr.dev](https://huntr.dev)
 
 - [Read the best practice to meet high-quality standard Pull Request Standard](https://github.com/418sec/huntr/wiki/Pull-Request-Standard)
 - [Follow the Pull Request Template to ease the application of contribution](https://github.com/418sec/huntr/wiki/Pull-Request-Template)
 
-### FAQ
+## FAQ
 
 - [What does a vulnerability in an open source repository look like?]()
 
