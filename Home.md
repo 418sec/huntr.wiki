@@ -14,7 +14,7 @@ We are currently in the process of writing our wiki page. This will include help
 - [Read the best practice to meet high-quality standard Pull Request Standard](https://github.com/418sec/huntr/wiki/Pull-Request-Standard)
 - [Follow the Pull Request Template to ease the application of contribution](https://github.com/418sec/huntr/wiki/Pull-Request-Template)
 
-### Titles
+### FAQ
 
 - [What does a vulnerability in an open source repository look like?]()
 
