@@ -21,7 +21,7 @@ We are currently in the process of writing our wiki page. This will include help
 - [What extra information/resources should I include in my pull request?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [How do I make sure that I haven't made a breaking change to a repository?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 
-# Resources
+## Resources
 
 - [Pull Request Standard](https://github.com/418sec/huntr/wiki/Pull-Request-Standard)
 - [Pull Request Template](https://github.com/418sec/huntr/wiki/Pull-Request-Template)
@@ -30,7 +30,7 @@ We are currently in the process of writing our wiki page. This will include help
 - [Request For Comment]()
 - [Useful Links]()
 
-### Contributing to 418sec/huntr
+## Contributing to 418sec/huntr
 
 - [Contribute to the huntr wiki!]()
 - [Making a literature change]()
