@@ -7,8 +7,6 @@ For Pull Requests to meet a high-quality standard, follow these best practices:
   - description should introduce code changed
   - description should introduce the engineering you've used to fix the issue
 
----
-
 ## Code style
 
 - Check for typos
@@ -20,8 +18,6 @@ For Pull Requests to meet a high-quality standard, follow these best practices:
   - kebab-case (user-login-count)
 - Avoid logging on standard ouput
   - avoid console.log and prefer to throw an error
-
----
 
 ## Unit testing and Proof of Fix
 
