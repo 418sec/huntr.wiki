@@ -32,7 +32,7 @@ We are currently in the process of writing our wiki page. This will include help
 
 ## Contributing to 418sec/huntr
 
-- [Contribute to the huntr wiki!]()
+- [Contribute to the huntr wiki!](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [Making a literature change]()
 - [Becoming a huntr](https://www.huntr.dev/)
 - [Becoming a sheriff](https://www.huntr.dev/contact-us)
