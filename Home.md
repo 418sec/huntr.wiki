@@ -1,4 +1,9 @@
-# Welcome to the huntr wiki!
+<h1 align="left">
+  <img src="static/icon.png" alt="huntr.dev" width="200px"></a>
+  <br>
+</h1>
+
+## Welcome to the huntr wiki!
 
 ### huntr - the bug bounty board for securing open source code
 
@@ -24,24 +29,17 @@ What extra information/resources should I include in my pull request?
 
 How do I make sure that I haven't made a breaking change to a repository?
 
-### Resources
+# Resources
 
-Pull Request Template
-
-Useful Links
-
-Request For Comment
-
-Literature on open source security
-
-Literature on bug bounty / crowd-sourcing
+- [Pull Request Template](https://github.com/418sec/huntr/wiki/Pull-Request-Template)
+- [Useful Links]()
+- [Request For Comment]()
+- [Literature on open source security]()
+- [Literature on bug bounty / crowd-sourcing]()
 
 ### Contributing to 418sec/huntr
 
-Making a literature change
-
-Becoming a sheriff
-
-Becoming a huntr
-
-Becoming a contributor/author
+- [Making a literature change]()
+- [Becoming a huntr](https://www.huntr.dev/)
+- [Becoming a sheriff](https://www.huntr.dev/contact-us)
+- [Becoming a contributor/author]()
