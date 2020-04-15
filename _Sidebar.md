@@ -1,1 +1,1 @@
-https://huntr.dev
+[huntr.dev website](https://www.huntr.dev/)
