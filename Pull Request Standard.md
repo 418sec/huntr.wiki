@@ -3,14 +3,14 @@ For pull requests to meet a high-quality standard, we suggest you follow the bes
 ## Comment and description
 
 - [ ] Describe code changed in a high-level abstract
-  -comment should be readable, understandable and accurate to a large public
-  -description should introduce code changed
+  - comment should be readable, understandable and accurate to a large public
+  - description should introduce code changed
   - description should introduce the engineering you've used to fix the issue
 
 ## Code style and integration
 
 - [ ] Check for typos
-  - [ ] use a linter and handle errors
+  - use a linter and handle errors
 - [ ] Adopt the code style of the repository owner:
   - camelCase (userLoginCount)
   - PascalCase (UserLoginCount)
