@@ -18,7 +18,7 @@ _Provide and play an exploit to show the security issue you're fixing._
 
 _Replay the exploit to show the successful fix and mitigation behavior._
 
-### 👍 Testing and reliability
+### 👍 User Acceptance Testing (UAT)
 
 _Run the tests or run the software with a legit use-case to show that there are no breaking changes._
 
@@ -31,7 +31,7 @@ _Resume for everyone the implementation you've proposed to fix the security issu
 
 ### ❓ Technical description
 
-_Describe in deepth the technical implementation you've proposed to fix the security issue._
+_Describe the technical implementation you've proposed to fix the security issue._
 
 ### 🐛 Proof of Vulnerability (PoV)
 
