@@ -11,7 +11,7 @@ We are currently in the process of writing our wiki page. This will include help
 
 ## FAQ
 
-- [What does a vulnerability in an open source repository look like?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
+- [What does a vulnerability in an open source repository look like?](https://github.com/418sec/huntr/wiki/What-does-a-vulnerability-in-an-open-source-repository-look-like%3F)
 - [How do I improve my chances of winning a bounty?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [How do I open a pull request against 418sec?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [Coding standards for security fixes](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
