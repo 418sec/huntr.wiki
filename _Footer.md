@@ -1,4 +1,4 @@
-[huntr.dev website](https://www.huntr.dev/)
+[Visit huntr.dev today to get started and help secure the world's open source code!](https://www.huntr.dev/)
 
 <h1 align="left">
   <a href="https://www.huntr.dev/">
