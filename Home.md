@@ -1,4 +1,6 @@
-## Welcome to the huntr wiki!
+<a href="https://www.huntr.dev/">
+    <img src="static/icon.png" alt="huntr.dev" width="100%">
+</a>
 
 ### huntr - the bug bounty board for securing open source code
 
