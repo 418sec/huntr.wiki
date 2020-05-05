@@ -9,8 +9,8 @@
 
 |          	| What is it? 	| Why do we do it? 	|
 |----------	|:-------------:	|:--------:	|
-| **[Disclose](https://huntr.dev/app/bounties/open)** 	| ...         	| ...    	|
-| **[Fix](https://huntr.dev/app/bounties/disclose)**      	| ...         	| ...    	|
+| **[Disclose](https://huntr.dev/app/bounties/disclose)** 	| ...         	| ...    	|
+| **[Fix](https://huntr.dev/app/bounties/open)**      	| ...         	| ...    	|
 
 
 
@@ -21,11 +21,6 @@
 ***
 
 #### What is huntr?
-
-Andrew­->C­hina: Says Hello
-Note right of China: China thinks­\nabout it
-China-­->A­ndrew: How are you?
-Andrew­->>­China: I am good thanks!
 
 ### Read before contributing to [huntr.dev](https://huntr.dev)
 
