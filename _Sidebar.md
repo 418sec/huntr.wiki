@@ -1,1 +1,1 @@
-[huntr.dev website](https://www.huntr.dev/)
+<a href="https://www.huntr.dev/"><img src="static/icon.png" alt="huntr.dev" width="100%"></a>
