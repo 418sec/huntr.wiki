@@ -2,7 +2,7 @@
     <img src="static/icon.png" alt="huntr.dev" width="100%">
 </a>
 
-### huntr - the bug bounty board for securing open source code
+<h1 style="color:#ef5a4d;">huntr - the bug bounty board for securing open source code</h1>
 
 We are currently in the process of writing our wiki page. This will include helpful resources and information relating to [huntr](https://huntr.dev) and how to use it.
 
