@@ -9,7 +9,7 @@
 
 *To get started, click below:*
 
-<a href="https://www.huntr.dev/app/auth/login"><img src="https://help.dropsource.com/wp-content/uploads/sites/4/2017/02/gh-login-button.png" alt="Sign in with GitHub" width="20%"></a>
+<a href="https://www.huntr.dev/app/auth/login"><img src="https://help.dropsource.com/wp-content/uploads/sites/4/2017/02/gh-login-button.png" alt="Sign in with GitHub" width="25%"></a>
 
 ***
 
