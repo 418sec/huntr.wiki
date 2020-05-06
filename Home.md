@@ -5,27 +5,41 @@
 
 **Welcome to the huntr wiki!** 📖 👋
 
-**huntr** (**[huntr.dev](https://huntr.dev)**) is the new bug bounty board created by the UK startup **[418sec](https://418sec.com)**. It is the first bug bounty board that helps to secure the world's open source code. Our platform integrates with GitHub and our community is made up of open source contributors, ethical hackers and software developers. Our platform serves two purposes: **disclose** and **fix**.
+**huntr** (**[huntr.dev](https://huntr.dev)**) is the new bug bounty board created by the UK startup **[418sec](https://418sec.com)**. It is the first bug bounty board that helps secure the world's open source code. Our platform integrates with GitHub and our community is made up of open source contributors, ethical hackers and software developers. _To get started, click below_:
+***
 
-|          	| What is it? 	| Why do we do it? 	|
-|----------	|:-------------:	|:--------:	|
-| **[Disclose](https://huntr.dev/app/bounties/disclose)** 	| ...         	| ...    	|
-| **[Fix](https://huntr.dev/app/bounties/open)**      	| ...         	| ...    	|
+### Getting Started
 
-
-
-<br>*To get started, click below:*
+You will need a GitHub account to contribute and login to our platform. **To get started, click here**:
 
 <a href="https://www.huntr.dev/app/auth/login"><img src="https://help.dropsource.com/wp-content/uploads/sites/4/2017/02/gh-login-button.png" alt="Sign in with GitHub" width="25%"></a>
 
+You can also contribute directly through GitHub by: 
+
+- Opening a pull request against our [huntr](https://github.com/418sec/huntr) repository for a vulnerability disclosure
+- Opening a pull request against one of our 418sec forks for a vulnerability fix
+
 ***
 
-#### What is huntr?
+### Contribution
+* Dislose (Guidelines)
+  - Pull Request Template
+  - Contribution Standard
+* Fix (Guidelines)
+  - Pull Request Template
+  - Contribution Standard
+* Sheriff (Guidelines)
+* Wiki (Guidelines)
+  - Contribution Standard
 
-### Read before contributing to [huntr.dev](https://huntr.dev)
+***
 
-- [Read the best practice to meet high-quality standard](https://github.com/418sec/huntr/wiki/Pull-Request-Standard)
-- [Follow a template to ease the application of contribution](https://github.com/418sec/huntr/wiki/Pull-Request-Template)
+### Resources
+
+* Crowdsourced Security (Reading)
+* Open Source Security (Reading)
+
+***
 
 ### FAQ
 
@@ -39,19 +53,19 @@
 - [What extra information/resources should I include in my pull request?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [How do I make sure that I haven't made a breaking change to a repository?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 
-### Resources
+***
 
-- [Pull Request Standard](https://github.com/418sec/huntr/wiki/Pull-Request-Standard)
-- [Pull Request Template](https://github.com/418sec/huntr/wiki/Pull-Request-Template)
-- [Literature on bug bounty and crowd-sourced security]()
-- [Literature on open source security]()
-- [Request For Comment]()
-- [Useful Links]()
+### Help & Community
+- [Discord](https://discord.gg/Z9kRqPu)
+- [Twitter](https://twitter.com/huntrdev)
+- [E-mail](mailto:info@huntr.dev)
 
-## Contributing to 418sec/huntr
+***
 
-- [Contribute to the huntr wiki!](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
-- [Making a literature change]()
-- [Becoming a huntr](https://www.huntr.dev/)
-- [Becoming a sheriff](https://www.huntr.dev/contact-us)
-- [Becoming a contributor/author]()
+### Useful Links
+
+- [GitHub](https://github.com/418sec)
+
+***
+
+
