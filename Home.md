@@ -28,6 +28,8 @@ You can also contribute directly through GitHub by:
 * Fix (Guidelines)
   - Pull Request Template
   - Contribution Standard
+  - Proof of Concept
+  - Unit Testing
 * Sheriff (Guidelines)
 * Wiki (Guidelines)
   - Contribution Standard
@@ -45,8 +47,7 @@ You can also contribute directly through GitHub by:
 
 - [What does a vulnerability in an open source repository look like?](https://github.com/418sec/huntr/wiki/What-does-a-vulnerability-in-an-open-source-repository-look-like%3F)
 - [How do I improve my chances of winning a bounty?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
-- [How do I open a pull request against 418sec?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
-- [Coding standards for security fixes](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
+- [How do I open a pull request against 418sec fork?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [How do I prove that a vulnerability has been fixed?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [What is a package owner looking for in a vulnerability fix?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [What is a unit test & how do I write one?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
