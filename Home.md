@@ -34,7 +34,7 @@ You can also contribute directly through GitHub by:
 
 ***
 
-### Resources
+### Resources & Reading
 
 * Crowdsourced Security (Reading)
 * Open Source Security (Reading)
@@ -65,7 +65,3 @@ You can also contribute directly through GitHub by:
 ### Useful Links
 
 - [GitHub](https://github.com/418sec)
-
-***
-
-
