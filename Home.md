@@ -25,7 +25,7 @@ You can also contribute directly through GitHub by:
 * Dislose (Guidelines)
   - Pull Request Template
   - Contribution Standard
-* Fix (Guidelines)
+* [Fix (Guidelines)](https://github.com/418sec/huntr/wiki/Fix-(Guidelines))
   - [Pull Request Template](https://github.com/418sec/huntr/wiki/Fix-(Guidelines)-(Pull-Request-Template))
   - [Contribution Standard](https://github.com/418sec/huntr/wiki/Fix-(Guidelines)-(Pull-Request-Standard))
   - Proof of Concept
