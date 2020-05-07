@@ -6,6 +6,6 @@
   - Standard
 - [Fix]()
   - [Template](https://github.com/418sec/huntr/wiki/Fix-(Guidelines)-(Pull-Request-Template))
-  - Standard
+  - [Standard](https://github.com/418sec/huntr/wiki/Fix-(Guidelines)-(Pull-Request-Standard))
   - Proof of Concept
   - Unit Testing
