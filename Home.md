@@ -38,6 +38,7 @@ You can also contribute directly through GitHub by:
 
 ### Resources & Reading
 
+* [How a startup wants to help secure the open source ecosystem with huntr, a bug bounty board](https://aws.amazon.com/blogs/opensource/how-a-startup-wants-to-help-secure-the-open-source-ecosystem-with-huntr-a-bug-bounty-board/)
 * Crowdsourced Security (Reading)
 * Open Source Security (Reading)
 
