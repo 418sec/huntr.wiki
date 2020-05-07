@@ -26,7 +26,7 @@ You can also contribute directly through GitHub by:
   - Pull Request Template
   - Contribution Standard
 * Fix (Guidelines)
-  - [Pull Request Template](https://github.com/418sec/huntr/wiki/Pull-Request-Template)
+  - [Pull Request Template](https://github.com/418sec/huntr/wiki/Fix-(Guidelines)-(Pull-Request-Template))
   - Contribution Standard
   - Proof of Concept
   - Unit Testing
