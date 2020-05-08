@@ -21,7 +21,7 @@ For your pull request to meet a high-quality standard, we suggest you follow the
 
   🐫 Camel case, e.g. `userLoginCount`
 
-  👾 Pascal case, e.g. `UserLoginCount`
+  🔢 Pascal case, e.g. `UserLoginCount`
 
   🐍 Snake case, e.g. `user_login_count`
 
