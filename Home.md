@@ -36,21 +36,12 @@ You can also contribute directly through GitHub by:
 
 ***
 
-### Resources & Reading
-
-* [How a startup wants to help secure the open source ecosystem with huntr, a bug bounty board](https://aws.amazon.com/blogs/opensource/how-a-startup-wants-to-help-secure-the-open-source-ecosystem-with-huntr-a-bug-bounty-board/)
-* Crowdsourced Security (Reading)
-* Open Source Security (Reading)
-
-***
-
 ### FAQ
 
-- [What does a vulnerability in an open source repository look like?](https://github.com/418sec/huntr/wiki/What-does-a-vulnerability-in-an-open-source-repository-look-like%3F)
 - [How do I improve my chances of winning a bounty?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [How do I open a pull request against 418sec fork?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [How do I prove that a vulnerability has been fixed?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
-- [What is a package owner looking for in a vulnerability fix?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
+- [What is a package maintainer looking for in a vulnerability fix?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [What is a unit test & how do I write one?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [What extra information/resources should I include in my pull request?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
 - [How do I make sure that I haven't made a breaking change to a repository?](https://github.com/418sec/huntr/wiki/Contribute-to-the-huntr-wiki)
